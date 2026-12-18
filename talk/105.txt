@@ -1,0 +1,39 @@
+参考文献
+[1] Yu Q, et al. China’s urban EV ultra-fast charging distorts regulated price signals and elevates
+risk to grid stability[J]. Nature Communications, 2025. 论文，Zhao 等的订单数据。
+[2] Wang Q, Liu S, Su Z, et al. A city-scale dataset of public electric vehicle charging transac-
+tions and infrastructure[J]. Scientific Data, 2026, 13: 1577. doi:10.1038/s41597-026-07918-5.
+Figshare 数据集.
+[3] Thango B A, Ayetor G K. City-Scale Optimization of Public Electric Vehicle Charging In-
+frastructure: Spatio-Temporal Demand Forecasting, Graph Learning and Multi-Objective Sit-
+ing[J]. World Electric Vehicle Journal, 2026, 17(9): 479.
+[4] Lin S, Lin W, Hu X, et al. CycleNet: Enhancing time series forecasting through modeling
+periodic patterns[C]. Advances in Neural Information Processing Systems, 2024, 37.
+[5] Wang Y, Wu H, Dong J, et al. TimeXer: Empowering transformers for time series forecasting
+with exogenous variables[C]. Advances in Neural Information Processing Systems, 2024, 37.
+[6] Williams A R, Ashok A, Marcotte E, et al. Context is Key: A Benchmark for Forecasting with
+Essential Textual Information[C]. ICML, 2025, 267: 66887–66944. PMLR.
+[7] Jiang Y, Yu W, Lee G, et al. TimeXL: Explainable Multi-modal Time Series Prediction with
+LLM-in-the-Loop[C]. NeurIPS, 2025. 论文及附录.
+[8] Tseng G, Fuller A, Reil M, et al. Galileo: Learning Global and Local Features of Many Remote
+Sensing Modalities[C]. ICML, 2025, 267: 60280–60300. PMLR.
+[9] Elmachtoub A N, Grigas P. Smart“Predict, then Optimize”[J]. Management Science, 2022,
+68(1): 9–26. doi:10.1287/mnsc.2020.3922.
+[10] Kong L, Mu W, Cui J, et al. Distribution-Free Decision-Focused Learning[C]. Proceedings of
+the 41st Conference on Uncertainty in Artificial Intelligence, PMLR, 2025, 286: 2269–2290.
+论文与附录.
+[11] NASA EOSDIS. Global Imagery Browse Services. MODIS Terra Corrected Reflectance, True
+Color[DS]. 产品说明。逐日范围、请求参数及文件校验值见数据附件。
+[12] Open-Meteo. Historical Weather API[DS]. ERA5, Copernicus Climate Change Service,
+ECMWF. 数据说明。
+[13] 生态环境部，国家统计局. 关于发布2022 年、2023 年电力二氧化碳排放因子的公告[Z].
+公告2024 年第33 号、2025 年第47 号，附表3.
+[14] 生态环境部等. 关于发布2024 年电力碳足迹因子数据的公告[Z]. 公告2025 年第19 号.
+[15] Li Y, Zhang S, Li W, et al. High temporal and spatial resolution projected electricity carbon
+emission factors of China from 2025–2060[J]. Scientific Data, 2026, 13: 926. 图9，北京S1
+基准情景.
+[16] PlanetaryEnergy. CISPO China power system scenarios[DS]. 2026-08-13. Beijing, 2030,
+provincial average with imports.
+[17] Zhong Z, Yu Y, Zhao X. Revisiting electric vehicle life cycle greenhouse gas emissions in
+China: A marginal emission perspective[J]. iScience, 2023, 26(5): 106565. 图S5、S6、S10.
+100

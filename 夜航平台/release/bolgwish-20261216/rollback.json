@@ -1,0 +1,13 @@
+{
+  "project": "bolgwish",
+  "production_before": "8626509a-90c4-442f-bb72-0172e27eac5d",
+  "rollback_url": "https://8626509a.bolgwish.pages.dev",
+  "domains": [
+    "bolgwish.abc.sd",
+    "bolgwish.pages.dev"
+  ],
+  "dns": "@ CNAME bolgwish.pages.dev TTL 3600 flatten off",
+  "original": "风物手记 · Field Notes",
+  "package": "E:\\pycharm\\charge-station\\夜航平台\\release\\bolgwish-20261216\\website.zip",
+  "sha256": "906ac192ebdbe46c7c48b600ff710627ddbc5b567710c019065bd5ad5a7234ba"
+}

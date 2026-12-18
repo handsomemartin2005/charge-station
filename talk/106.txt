@@ -1,0 +1,34 @@
+[18] 北京市生态环境局. 北京市碳普惠绿色充电方法学，BCER-01-104-V01[Z]. 2026 年第25
+号通告，附件1. 另见京环发〔2025〕11 号、DB11/T 1785—2020 表A.2.
+[19] 北京市生态环境局. 打造应对气候变化北京样板，推动首都绿色低碳转型[EB/OL]. 2026-
+04-14.
+[20] 北京市城市管理委员会. 北京市2025 年电力市场化交易方案[Z]. 京管发〔2024〕11 号，
+第四部分.
+[21] 北京市发展和改革委员会. 关于北京电网第三监管周期输配电价及有关事项的通知[Z].
+京发改〔2023〕637 号，附表.
+[22] 东吴证券研究所. 各地电网代理购电价格月度统计[R]. 2025-09-15，行业周报第9 页表
+1，北京行.
+[23] 国务院办公厅. 关于进一步构建高质量充电基础设施体系的指导意见[Z]. 国办发〔2023〕
+19 号.
+[24] Huawei Technologies Co., Ltd. Environmental Product Declaration, Smart String Energy Stor-
+age System[R]. EPD-CN-00007, 2024: 15–16.
+[25] Sungrow Power Supply Co., Ltd. Environmental Product Declaration, ST5015UX Battery
+Module of Energy Storage System[R]. EPDITALY0945, revised 2025-11-26, Tables 5-2, 7-
+2.
+[26] 江苏北人. 问询函回复中关于储能柜询价及公允价值的说明[R]. 2026-07-18: 100–101.
+[27] Li Y, et al. Projected electricity carbon emission factors of China, scenarios S1–S5[DS].
+Figshare, version 3, 2026. 原始逐时工作簿及数据说明。
+[28] Xiong et al. 中国省级电力生命周期因子及核算方法[J]. Scientific Data, 2026. Zenodo 数
+据记录20344652，表1、3、4。
+[29] ecoinvent 3.9. Battery production, Li-ion, LFP, rechargeable, prismatic, China[DS]. GIS-LCA
+平台过程手记R116，IPCC 2021 GWP100，按参考产品的质量及额定容量折算。
+[30] Bailey M R, Brown D P, Myers E, Shaffer B, Wolak F A. Electric vehicles and the energy
+transition: Unintended consequences of time-of-use pricing[J]. American Economic Review:
+Insights, 2025, 7(4): 550–566.
+[31] Bailey M R, Brown D P, Shaffer B, Wolak F A. Show me the money! A field experiment on
+electric vehicle charge timing[J]. American Economic Journal: Economic Policy, 2025, 17(2):
+259–284.
+[32] Weitzman M L. Prices vs. quantities[J]. Review of Economic Studies, 1974, 41(4): 477–491.
+[33] Owen G. On the core of linear production games[J]. Mathematical Programming, 1975, 9:
+358–370.
+101

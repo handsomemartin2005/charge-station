@@ -1,0 +1,10 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+p=Path.cwd()
+with sync_playwright() as pw:
+ b=pw.chromium.launch(channel='chrome',headless=True);t=b.new_page(viewport={'width':1440,'height':1020});errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.set_default_timeout(3500);t.goto((p/'index.html').as_uri());print('load',errors,flush=True);t.click('#animateAll');assert t.evaluate('isAfter && intervalD && allDay()');t.click('#geoPlay');print(t.inner_text('#effects'),t.inner_text('#transferNote'),flush=True);print(t.evaluate('modelD.parts'),flush=True);t.locator('.mapgrid').screenshot(path=p/'routes.png');t.click('#editRoutes');t.click('#everyD');t.click('#commitD');assert t.evaluate('modelD.parts.length===15&&modelD.sim.every((r,i)=>totalD(r)===totalD(modelD.base[i]))');t.click('#editRoutes');t.click('#clearD');assert t.is_disabled('#commitD');t.click('#nearD');t.click('#evenD');t.click('#commitD');t.click('#geoPlay');t.wait_for_function('hr===0');t.click('#geoPlay');t.click('#temporal');t.click('#geo22');assert t.evaluate('totalD(modelD.sim.flat())===totalD(modelD.base.flat())');t.click('#spatial');t.click('#geo23');t.click('[data-view=flow]');print(t.inner_text('#massAudit'),t.locator('.moving').count());t.locator('.board').screenshot(path=p/'flow-new.png');t.click('#tracePlay');t.wait_for_function('hr===0');t.click('#tracePlay');t.click('[data-view=policies]');assert t.locator('#timeline button').count()==8;t.locator('.polShell').screenshot(path=p/'policy-new.png');t.select_option('#pScope','北京');assert t.locator('#timeline button').count()==3;t.select_option('#pSort','时间从晚到早');t.locator('#timeline button').first.click();t.click('#policyAction');assert t.evaluate("view==='mapview' && isAfter");
+ for w in [390,768,1280]:
+  t.set_viewport_size({'width':w,'height':950})
+  for v in ['mapview','flow','policies']:
+   t.click('[data-view='+v+']');print(w,v,t.evaluate('document.documentElement.scrollWidth-innerWidth'),flush=True)
+ print('errors',errors,flush=True);assert not errors;b.close()

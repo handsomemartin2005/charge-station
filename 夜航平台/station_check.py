@@ -1,0 +1,8 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+p=Path.cwd();url=(p/'index.html').as_uri()
+with sync_playwright() as pw:
+ b=pw.chromium.launch(channel='chrome',headless=True);t=b.new_page(viewport={'width':1440,'height':950},reduced_motion='reduce');errors=[];t.on('pageerror',lambda e:errors.append(str(e)));t.set_default_timeout(3000);t.goto(url);print('load',errors,flush=True);t.click('#openAllStations');t.wait_for_function('document.querySelector("#atlasCanvas").width>500');print(t.inner_text('#atlas-counts'),t.inner_text('#atlas-title'));t.locator('#stationAtlas').screenshot(path=p/'station-preview.png');t.fill('#atlas-id','1');t.click('#atlas-search button');assert 'ST_000001' in t.inner_text('#atlas-result');print(t.inner_text('#atlas-result'));t.click('#atlas-missing');assert '13' in t.inner_text('#atlas-stats');t.locator('#atlas-rows button').first.click();assert '界外' in t.inner_text('#atlas-result');t.click('#atlas-reset');t.select_option('#atlas-month','5');assert '7,941' in t.inner_text('#atlas-stats');t.select_option('#atlas-month','4');assert '6,230' in t.inner_text('#atlas-stats');t.click('#atlas-reset');t.select_option('#atlas-region','2');print(t.inner_text('#atlas-counts'));t.click('#atlas-next');t.locator('#atlas-rows button').first.click();t.click('#atlas-back');t.click('[data-view=mapview]');t.click('#geoAfter');assert t.evaluate('totalD(modelD.diff)===0');t.click('[data-view=stationAtlas]');
+ for w in [390,768,1280]:
+  t.set_viewport_size({'width':w,'height':920});t.click('#atlas-home');print(w,t.evaluate('document.documentElement.scrollWidth-innerWidth'));assert t.evaluate('document.documentElement.scrollWidth<=innerWidth')
+ print('errors',errors);assert not errors;b.close()

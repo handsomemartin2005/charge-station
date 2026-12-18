@@ -1,0 +1,10 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+p=Path.cwd();url=(p/'index.html').as_uri()
+with sync_playwright() as pw:
+ b=pw.chromium.launch(channel='chrome',headless=True);t=b.new_page(viewport={'width':1440,'height':1020},reduced_motion='reduce');err=[];t.on('pageerror',lambda e:err.append(str(e)));t.set_default_timeout(3500);t.goto(url+'#lab');print('load',err,flush=True);print(t.locator('#predictionDetail').inner_text()[:150],flush=True);t.locator('#lab').screenshot(path=p/'forecast-lab.png');t.locator('#labhorizon button').last.click();t.select_option('#labperiod','BJ24');t.select_option('#labmodel','7');t.locator('.sensor').nth(1).click();t.locator('#labtabs button').nth(1).click();print(t.inner_text('#dealMetrics'),flush=True);assert '366.55' in t.inner_text('#dealMetrics');t.locator('#lab').screenshot(path=p/'game-lab.png');t.select_option('#offerMethod','fluid7_int');assert '287.39' in t.inner_text('#dealMetrics');t.click('#tryCustom');t.locator('#billCut').fill('0');t.locator('#feeCut').fill('0');assert '0.0%' in t.inner_text('#dealMetrics');t.locator('#feeCut').fill('8');assert '40.0%' in t.inner_text('#dealMetrics');t.locator('#labtabs button').last.click();assert t.locator('.labnode').count()==16;print(t.inner_text('#coalMetrics'),flush=True);t.click('#weakest');assert '0.0240' in t.inner_text('#coalBalance');t.locator('#settleModes button').nth(2).click();assert '11 / 16' in t.inner_text('#coalMetrics');t.click('#challenge');t.locator('#lab').screenshot(path=p/'coalition-lab.png');t.select_option('#coalScope','season');assert '9 / 16' in t.inner_text('#coalMetrics');t.click('[data-view=mapview]');t.click('#geoAfter');assert t.evaluate('totalD(modelD.diff)===0');t.click('[data-view=lab]');
+ for w in [390,768,1280]:
+  t.set_viewport_size({'width':w,'height':920});
+  for i in range(3):
+   t.locator('#labtabs button').nth(i).click();print(w,i,t.evaluate('document.documentElement.scrollWidth-innerWidth'),flush=True)
+ print('errors',err);assert not err;b.close()
